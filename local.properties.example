@@ -1,0 +1,9 @@
+# Copy this file to "local.properties" (already git-ignored).
+# Only the Android SDK path goes here now — Android Studio usually writes
+# this line for you automatically on first project sync.
+#
+# The Gemini API key is NOT configured here anymore. It's entered at
+# runtime from the app's Settings screen (gear icon) and stored locally
+# via Android Keystore-backed encryption. See storage/ApiKeyStore.kt.
+
+sdk.dir=/path/to/your/Android/sdk
